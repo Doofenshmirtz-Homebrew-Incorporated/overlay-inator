@@ -1,0 +1,5 @@
+{
+  "name": "kaihen-overlay",
+  "requires_reboot": false,
+  "load_priority": 40
+}

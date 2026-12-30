@@ -1,0 +1,10 @@
+build/
+dist/
+out/
+third_party/
+*.o
+*.d
+*.elf
+*.nso
+*.nro
+*.map
